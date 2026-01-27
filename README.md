@@ -1,4 +1,4 @@
-#Secure FaceID System
+# Secure FaceID System
 
 A professional-grade biometric authentication system built with **Python**, featuring a modern UI and State-of-the-Art (SOTA) face recognition.
 
