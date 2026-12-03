@@ -66,3 +66,7 @@ utils.py          Small Tkinter widget helpers
 requirements.txt  insightface, onnxruntime, opencv-python, numpy, Pillow
 face_db/          Enrolled embeddings (git-ignored)
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
